@@ -2,7 +2,7 @@
 
 **Online SMS Reception** is a reliable way to receive text messages online without using your personal phone number. Our service is perfect for users who want to **receive SMS in the United Kingdom** instantly while staying private and secure.
 
-[![image](https://github.com/user-attachments/assets/ae8b2913-148d-4572-9cd2-c3c36c66b1b3)](https://dub.sh/sms-gb)
+[![image](https://github.com/user-attachments/assets/ae8b2913-148d-4572-9cd2-c3c36c66b1b3)](https://freereceivesms.top/)
 
 
 ## Temporary Phone Numbers for UK SMS Online
