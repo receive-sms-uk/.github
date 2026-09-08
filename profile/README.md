@@ -1,9 +1,8 @@
 # Receive SMS for Free in the United Kingdom
 
-**Online SMS Reception** is a reliable way to receive text messages online without using your personal phone number. Our service is perfect for users who want to **receive SMS in the United Kingdom** instantly while staying private and secure.
+[**Online SMS Reception**](https://www.otpdrop.com/) is a reliable way to receive text messages online without using your personal phone number. Our service is perfect for users who want to **receive SMS in the United Kingdom** instantly while staying private and secure.
 
-[![image](https://github.com/user-attachments/assets/ae8b2913-148d-4572-9cd2-c3c36c66b1b3)](https://freereceivesms.top/)
-
+[![image](https://github.com/user-attachments/assets/9ceb1db9-d084-4857-9190-64aace62a72e)](https://www.otpdrop.com/)
 
 ## Temporary Phone Numbers for UK SMS Online
 
